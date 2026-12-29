@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geode Commutator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="viewport">
+    <canvas id="gameCanvas" aria-label="Geode Commutator Simulation Canvas"></canvas>
+    <div id="hud" class="hud" aria-live="polite">
+      <div class="hud-group">
+        <span class="hud-label">STATE</span>
+        <span id="hudState" class="hud-value">MENU</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">RESONANCE</span>
+        <span id="hudResonance" class="hud-value">0%</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">CHARGE</span>
+        <span id="hudCharge" class="hud-value">0</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">STABILITY</span>
+        <span id="hudStability" class="hud-value">100%</span>
+      </div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
