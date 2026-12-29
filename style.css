@@ -7,12 +7,12 @@
 }
 
 :root {
-  --bg-deep: #070a12;
-  --bg-panel: rgba(12, 18, 32, 0.78);
-  --border-glow: rgba(110, 231, 255, 0.25);
-  --text-main: #e6f1ff;
-  --text-muted: #7f93b0;
-  --accent: #6ee7ff;
+  --bg-deep: #04050c;
+  --bg-panel: rgba(10, 12, 26, 0.8);
+  --border-glow: rgba(168, 85, 247, 0.35);
+  --text-main: #eef2ff;
+  --text-muted: #94a3b8;
+  --accent: #7dd3fc;
 }
 
 html,
@@ -20,7 +20,7 @@ body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: radial-gradient(circle at center, #0e172a 0%, var(--bg-deep) 75%);
+  background: radial-gradient(circle at 50% 45%, #13112b 0%, #090a18 55%, var(--bg-deep) 100%);
   color: var(--text-main);
   font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   user-select: none;
